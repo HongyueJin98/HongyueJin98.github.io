@@ -1,0 +1,133 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+---
+
+<MainLayout title="Publications - Hongyue Jin">
+
+<section class="pub-container">
+  <h1>Publications</h1>
+
+  <div class="pub-card">
+    <div class="pub-year">2026</div>
+
+    <div class="pub-content">
+      <h2>Exploiting TLBs in Virtualized GPUs for Cross-VM Side-Channel Attacks</h2>
+
+      <p class="venue">NDSS 2026</p>
+
+      <p class="authors">
+        Hongyue Jin et al.
+      </p>
+
+      <p class="abstract">
+        This work investigates side-channel attacks targeting Translation
+        Lookaside Buffers (TLBs) in virtualized GPU environments. It studies
+        how GPU memory translation structures can be exploited to construct
+        timing-based side channels and infer victim workload behavior.
+      </p>
+
+      <div class="tags">
+        <span>GPU Security</span>
+        <span>Side Channel</span>
+        <span>TLB</span>
+        <span>Virtualization</span>
+        <span>Microarchitecture</span>
+      </div>
+
+      <div class="pub-links">
+        <span class="coming">Paper coming soon</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</MainLayout>
+
+<style>
+.pub-container {
+  max-width: 950px;
+  margin: 60px auto;
+  padding: 0 30px;
+}
+
+h1 {
+  margin-bottom: 35px;
+}
+
+.pub-card {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 25px;
+  background: white;
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+  border-left: 5px solid var(--primary);
+}
+
+.pub-year {
+  font-size: 22px;
+  font-weight: bold;
+  color: var(--primary);
+}
+
+.pub-content h2 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 24px;
+}
+
+.venue {
+  font-weight: bold;
+  color: #444;
+  margin-bottom: 8px;
+}
+
+.authors {
+  color: #555;
+}
+
+.abstract {
+  line-height: 1.7;
+  margin-top: 18px;
+}
+
+.tags {
+  margin-top: 18px;
+}
+
+.tags span {
+  display: inline-block;
+  padding: 5px 11px;
+  margin: 0 8px 8px 0;
+  border-radius: 20px;
+  background: #f0f0f0;
+  font-size: 14px;
+}
+
+.pub-links {
+  margin-top: 20px;
+}
+
+.pub-links a,
+.coming {
+  display: inline-block;
+  padding: 8px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  color: #222;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.coming {
+  color: #666;
+  background: #fafafa;
+}
+
+@media (max-width: 750px) {
+  .pub-card {
+    grid-template-columns: 1fr;
+  }
+}
+</style>

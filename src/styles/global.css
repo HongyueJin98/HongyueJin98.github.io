@@ -1,0 +1,121 @@
+:root {
+
+  --bg: #f8fafc;
+  --bg-soft: #eef4ff;
+
+  --card: #ffffff;
+
+  --text: #0f172a;
+  --muted: #64748b;
+
+  /* 主色调 */
+  --primary: #0f172a;
+  --primary-light: #1e293b;
+  --primary-soft: #334155;
+
+  /* 强调色 */
+  --accent: #3b82f6;
+
+  --border: #dbe4f0;
+
+  --tag-bg: #e8eefc;
+  --tag-text: #334155;
+
+  --shadow:
+    0 8px 28px rgba(15,23,42,0.08);
+}
+
+
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+
+  margin: 0;
+
+  font-family:
+    Inter,
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--bg) 0%,
+      var(--bg-soft) 50%,
+      var(--bg) 100%
+    );
+
+  color: var(--text);
+
+  line-height: 1.7;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.page-container {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 0 30px;
+}
+
+.page-title {
+  font-size: 42px;
+  margin-bottom: 35px;
+}
+
+.card-surface {
+  background: var(--card);
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.section-title {
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes softFloat {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}

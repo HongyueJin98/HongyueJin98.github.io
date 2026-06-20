@@ -1,0 +1,190 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+---
+
+<MainLayout title="Hongyue Jin">
+
+<div class="container">
+
+  <section class="hero">
+
+    <div class="header">
+      <div>
+        <img src="/images/profile.jpg" class="profile" />
+      </div>
+
+      <div>
+        <h1>Hongyue Jin</h1>
+
+        <div class="subtitle">
+          Computer Systems · GPU Security · Computer Architecture
+        </div>
+
+        <p class="bio">
+          Welcome to my personal website. I am interested in computer systems,
+          GPU security, side-channel attacks, computer architecture, and
+          interdisciplinary computational research.
+        </p>
+
+        <p class="email">
+          Email: windeaves@gmail.com
+        </p>
+      </div>
+    </div>
+
+  </section>
+
+  <div class="card">
+
+
+    <div class="section">
+      <h2>News</h2>
+      <ul>
+        <li>Website under construction.</li>
+        <li>More research projects and course projects will be added soon.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Selected Highlights</h2>
+      <ul>
+        <li>GPU security and side-channel research.</li>
+        <li>Computer architecture and systems projects.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<style>
+.container {
+  max-width: 1000px;
+  margin: 90px auto 60px auto;
+  padding: 0 30px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.68);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  padding: 28px 36px;
+  border-radius: 18px;
+  box-shadow: 0 18px 45px rgba(31, 41, 55, 0.12);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+
+.hero {
+  background: linear-gradient(
+    135deg,
+    #1f2937 0%,
+    #273449 55%,
+    #334155 100%
+  );
+
+  color: #f8fafc;
+  padding: 50px;
+  border-radius: 20px;
+  margin-bottom: 35px;
+  box-shadow: 0 18px 45px rgba(31, 41, 55, 0.22);
+  animation: fadeUp 0.7s ease-out both;
+
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  right: -120px;
+  top: -120px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.035);
+}
+.header {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 45px;
+  align-items: start;
+}
+
+.profile {
+  width: 240px;
+  border-radius: 14px;
+  border: 4px solid rgba(255,255,255,0.15);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+  animation: softFloat 4s ease-in-out infinite;
+}
+.subtitle {
+  font-size: 18px;
+  color: #d6dde8;
+  margin-bottom: 25px;
+}
+
+.bio {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #d6dde8;
+}
+
+.email {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #cbd5e1;
+}
+
+
+h1 {
+  font-size: 44px;
+  margin: 0 0 10px 0;
+}
+
+
+.links {
+  margin-top: 25px;
+}
+
+.links a {
+  display: inline-block;
+  margin-right: 12px;
+  margin-bottom: 10px;
+  padding: 9px 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  color: #222;
+  text-decoration: none;
+}
+
+.links a:hover {
+  background: #f0f0f0;
+}
+
+.section {
+  margin-top: 20px;
+}
+
+.section h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(203, 213, 225, 0.8);
+  color: #334155;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+ul {
+  line-height: 1.8;
+}
+
+@media (max-width: 750px) {
+  .header {
+    grid-template-columns: 1fr;
+  }
+
+  .profile {
+    width: 220px;
+  }
+}
+</style>

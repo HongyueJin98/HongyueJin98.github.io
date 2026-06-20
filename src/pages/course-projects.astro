@@ -1,0 +1,52 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import ProjectCard from "../components/ProjectCard.astro";
+---
+
+<MainLayout title="Course Projects - Hongyue Jin">
+
+<section class="course-container">
+  <div class="course-header">
+    <h1>Course Projects</h1>
+
+    <p>
+      Selected course projects from my computer engineering, computer architecture,
+      parallel computing, and systems coursework. These projects cover hardware
+      design, FPGA-based analysis, GPU computing, and machine learning applications.
+    </p>
+  </div>
+  <ProjectCard
+    title="5-Stage MIPS Pipeline Processor"
+    description="Designed and implemented a five-stage pipelined MIPS processor in VHDL. The project includes instruction memory, data memory, ALU, register file, control logic, and pipeline registers. The design was developed and simulated on Linux using QuestaSim/ModelSim."
+    tags={["VHDL", "MIPS", "Pipeline Processor", "Computer Architecture", "Digital Design"]}
+    github="https://github.com/HongyueJin98/ee126-arm-pipeline-processor"
+  />
+
+  <ProjectCard
+    title="FPGA Thermal Side-Channel Analysis"
+    description="Investigated whether encryption algorithms running on FPGA platforms can be identified using RTL-level hardware features extracted from Vivado HLS synthesis reports. A fully connected neural network was trained to classify AES, PRESENT, Serpent, and RSA workloads."
+    tags={["FPGA", "Side Channel", "Vivado HLS", "PyTorch", "Machine Learning"]}
+    github="https://github.com/HongyueJin98/ee156-fpga-thermal-side-channel"
+  />
+
+  <ProjectCard
+    title="Shared Memory CNN Optimization"
+    description="Optimized convolutional neural network computation using CUDA shared memory techniques for improved GPU performance."
+    tags={["CUDA", "GPU Computing", "Parallel Computing", "CNN"]}
+  />
+
+</section>
+
+</MainLayout>
+
+<style>
+.course-container {
+  max-width: 950px;
+  margin: 60px auto;
+  padding: 0 30px;
+}
+
+h1 {
+  margin-bottom: 30px;
+}
+</style>
