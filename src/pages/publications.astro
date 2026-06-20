@@ -5,13 +5,22 @@ import MainLayout from "../layouts/MainLayout.astro";
 <MainLayout title="Publications - Hongyue Jin">
 
 <section class="pub-container">
-  <h1>Publications</h1>
+  <div class="pub-header">
+    <h1>Publications</h1>
+
+    <p>
+      Selected publications in GPU security, computer architecture,
+      virtualization, and side-channel analysis.
+    </p>
+  </div>
 
   <div class="pub-card">
     <div class="pub-year">2026</div>
 
     <div class="pub-content">
-      <h2>Exploiting TLBs in Virtualized GPUs for Cross-VM Side-Channel Attacks</h2>
+      <h2>
+        Exploiting TLBs in Virtualized GPUs for Cross-VM Side-Channel Attacks
+      </h2>
 
       <p class="venue">NDSS 2026</p>
 
@@ -35,7 +44,14 @@ import MainLayout from "../layouts/MainLayout.astro";
       </div>
 
       <div class="pub-links">
-        <span class="coming">Paper coming soon</span>
+        <a
+          href="https://www.ndss-symposium.org/ndss-paper/exploiting-tlbs-in-virtualized-gpus-for-cross-vm-side-channel-attacks/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Paper
+        </a>
+
       </div>
     </div>
   </div>
@@ -45,51 +61,83 @@ import MainLayout from "../layouts/MainLayout.astro";
 
 <style>
 .pub-container {
-  max-width: 950px;
-  margin: 60px auto;
+  max-width: 900px;
+  margin: 70px auto;
   padding: 0 30px;
 }
 
-h1 {
-  margin-bottom: 35px;
+.pub-header {
+  margin-bottom: 34px;
+  animation: fadeUp 0.7s ease-out both;
+}
+
+.pub-header h1 {
+  margin-bottom: 12px;
+  color: #334155;
+  font-size: 40px;
+}
+
+.pub-header p {
+  max-width: 760px;
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.8;
 }
 
 .pub-card {
   display: grid;
   grid-template-columns: 90px 1fr;
   gap: 25px;
-  background: white;
-  border-radius: 14px;
+
   padding: 28px;
-  box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+
+  border: 1px solid rgba(226, 232, 240, 0.85);
   border-left: 5px solid var(--primary);
+  border-radius: 16px;
+
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 14px 36px rgba(31, 41, 55, 0.10);
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  animation: fadeUp 0.75s ease-out both;
 }
 
 .pub-year {
+  color: #334155;
   font-size: 22px;
-  font-weight: bold;
-  color: var(--primary);
+  font-weight: 700;
 }
 
 .pub-content h2 {
   margin-top: 0;
   margin-bottom: 8px;
+
+  color: #334155;
+
   font-size: 24px;
+  line-height: 1.3;
 }
 
 .venue {
-  font-weight: bold;
-  color: #444;
   margin-bottom: 8px;
+
+  color: #475569;
+
+  font-weight: 700;
 }
 
 .authors {
-  color: #555;
+  color: #64748b;
 }
 
 .abstract {
-  line-height: 1.7;
   margin-top: 18px;
+
+  color: #475569;
+
+  line-height: 1.8;
 }
 
 .tags {
@@ -98,31 +146,69 @@ h1 {
 
 .tags span {
   display: inline-block;
-  padding: 5px 11px;
+
   margin: 0 8px 8px 0;
-  border-radius: 20px;
-  background: #f0f0f0;
+  padding: 6px 12px;
+
+  border-radius: 999px;
+
+  background: rgba(100, 116, 139, 0.10);
+  color: #475569;
+
   font-size: 14px;
+  font-weight: 500;
 }
 
 .pub-links {
-  margin-top: 20px;
+  margin-top: 22px;
 }
 
-.pub-links a,
-.coming {
-  display: inline-block;
-  padding: 8px 14px;
-  border: 1px solid #ccc;
-  border-radius: 6px;
-  color: #222;
-  text-decoration: none;
+.pub-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 100px;
+
+  margin-right: 12px;
+  padding: 12px 20px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #334155,
+    #475569
+  );
+
+  color: white;
+
   font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+
+  box-shadow: 0 8px 18px rgba(51, 65, 85, 0.18);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
 }
 
-.coming {
-  color: #666;
-  background: #fafafa;
+.pub-links a:hover {
+  transform: translateY(-2px);
+
+  background: linear-gradient(
+    135deg,
+    #1f2937,
+    #334155
+  );
+
+  color: white;
+  text-decoration: none;
+
+  box-shadow: 0 12px 24px rgba(31, 41, 55, 0.25);
 }
 
 @media (max-width: 750px) {
